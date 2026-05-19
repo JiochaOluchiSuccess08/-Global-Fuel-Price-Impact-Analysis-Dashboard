@@ -1,5 +1,22 @@
 # -Global-Fuel-Price-Impact-Analysis-Dashboard
-Data analysis project using Excel to explore retail sales performance, uncover revenue trends, and identify key business insights across channels, products, and suppliers.
+📄 Project Description
+
+The Global Fuel Price & Impact Analysis Dashboard is an interactive Power BI project designed to analyze global fuel pricing trends and the economic factors influencing fuel affordability across countries from 2020 to 2026.
+
+Using data sourced from Kaggle, the project examines the relationship between Brent crude oil prices, fuel subsidies, taxation policies, and income levels to uncover how these factors affect petrol, diesel, and LPG prices worldwide.
+
+SQL was used for data querying and analysis, while Power BI was used to create dynamic visualizations, KPI tracking, regional comparisons, trend analysis, and geographical mapping. The dashboard enables users to explore fuel price patterns across different regions and understand the impact of government policies on fuel costs.
+
+This project demonstrates practical skills in:
+
+- SQL querying and data analysis
+- Data cleaning and transformation
+- Power BI dashboard development
+- DAX calculations
+- Data storytelling and business intelligence reporting
+
+The dashboard provides actionable insights into global energy pricing trends and showcases the ability to transform raw data into meaningful analytical solutions.
+
 
 
 
